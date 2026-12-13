@@ -2,7 +2,7 @@
 #include<vector>
 using namespace std;
 int main(){
-    int i,x,y;
+    int i,x,sum=0,avg;
     int n=5;
     vector<int>v;
     for(i=0;i<5;i++){
@@ -10,7 +10,10 @@ int main(){
         cin>>x;
         v.push_back(x);
     }
-    for(y=0;y<v.size();y++){
-        cout<<v[y]<<" ";
+    for(x=0;x<v.size();x++){
+        sum+=v[x];
     }
+    cout<<"Sum of values: "<<sum<<endl;
+    avg=sum/v.size();
+    cout<<"Average is: "<<avg<<endl;
 }
